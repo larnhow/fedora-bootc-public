@@ -1,6 +1,6 @@
-#FROM quay.io/fedora-ostree-desktops/cosmic-atomic:44
-#FROM quay.io/fedora-ostree-desktops/kinoite:44
-FROM quay.io/fedora-ostree-desktops/silverblue:44
+#FROM quay.io/fedora-ostree-desktops/cosmic-atomic:45
+#FROM quay.io/fedora-ostree-desktops/kinoite:45
+FROM quay.io/fedora-ostree-desktops/silverblue:45
 
 RUN --mount=type=bind,source=resources,target=/tmp/resources,relabel=shared \
     --mount=type=bind,source=scripts,target=/tmp/scripts,relabel=shared \
